@@ -4,7 +4,7 @@ import pandas as pd
 import os
 import json
 import warnings
-kaokkakao
+
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 # ==========================================
